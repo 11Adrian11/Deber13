@@ -9,10 +9,10 @@ public class App {
         // Prueba Ejercicio 2
         Telefono t1 = new Telefono("Samsung", "S24", 250.0);
         t1.mostrarInfo();
-        
+
         System.out.println("Actualizando precio...");
-        t1.setPrecio(220.0); // Cambio válido
-        t1.setPrecio(-50.0); // Cambio inválido
+        t1.setPrecio(220.0);
+        t1.setPrecio(-50.0);
         t1.mostrarInfo();
     }
 }
