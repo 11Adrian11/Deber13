@@ -1,8 +1,8 @@
 public class App {
     public static void main(String[] args) {
         // Prueba Ejercicio 1
-        Mascota m1 = new Mascota("Firulais", "Perro", 3);
-        Mascota m2 = new Mascota("Michi", "Gato", 2);
+        Mascota m1 = new Mascota("Oti", "Perro", 7);
+        Mascota m2 = new Mascota("Kira", "Gato", 1);
         m1.mostrarInfo();
         m2.mostrarInfo();
 
